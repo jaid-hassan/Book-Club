@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="book_cream">#F5F9FF</color>
+    <color name="book_error">#0D47A1</color>
+    <color name="book_primary">#1565C0</color>
+    <color name="book_primary_dark">#0D47A1</color>
+    <color name="book_secondary">#2196F3</color>
+    <color name="book_surface">#FFFFFF</color>
+    <color name="book_text">#000000</color>
+    <string name="app_name">Book Club</string>
+    <string name="by_user_on_date">%1$s · %2$s</string>
+    <string name="email">Email address</string>
+    <string name="gcm_defaultSenderId" translatable="false">970157606427</string>
+    <string name="genre_format">Genre: %1$s</string>
+    <string name="google_api_key" translatable="false">AIzaSyCZpneHq-NmbOMbMmApicldSPUC7xYXHYM</string>
+    <string name="google_app_id" translatable="false">1:970157606427:android:69b89ad8a24d2997dc5abe</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCZpneHq-NmbOMbMmApicldSPUC7xYXHYM</string>
+    <string name="google_storage_bucket" translatable="false">book-club-45373.firebasestorage.app</string>
+    <string name="just_now">Just now</string>
+    <string name="project_id" translatable="false">book-club-45373</string>
+    <string name="rating_format">Rating %1$d / 5</string>
+    <string name="request_failed">Request failed. Please try again.</string>
+    <string name="reset_email_description">Enter your email and we will send a password-reset link.</string>
+    <string name="reset_email_sent">Reset email sent. Please check your inbox.</string>
+    <string name="send">Send</string>
+    <string name="send_reset_email">Send reset email</string>
+    <string name="valid_email_required">Enter a valid email address.</string>
+    <style name="Theme.BookClub" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/book_primary</item>
+        <item name="colorSecondary">@color/book_secondary</item>
+        <item name="android:colorAccent">@color/book_secondary</item>
+        <item name="android:navigationBarColor">@color/book_cream</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

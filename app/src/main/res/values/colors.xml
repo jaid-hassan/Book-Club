@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="book_primary">#1565C0</color>
+    <color name="book_primary_dark">#0D47A1</color>
+    <color name="book_secondary">#2196F3</color>
+    <color name="book_cream">#F5F9FF</color>
+    <color name="book_surface">#FFFFFF</color>
+    <color name="book_text">#000000</color>
+    <!-- Kept blue so all feedback follows the requested blue design. -->
+    <color name="book_error">#0D47A1</color>
+</resources>
